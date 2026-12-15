@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.streamlit/secrets.toml
+firebase-service-account.json
+chroma_db/
+campusmate_data/
+.pytest_cache/

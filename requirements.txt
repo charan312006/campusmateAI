@@ -1,0 +1,9 @@
+streamlit
+requests
+chromadb
+ollama
+pypdf
+python-docx
+streamlit-firebase-auth
+firebase-admin
+altair
